@@ -28,7 +28,7 @@ BRANCHES: Dict[str, Dict[str, Any]] = {
         "name": "Persian Darbar - Andheri East",
         "lat": 19.1130, "lng": 72.8796,
         "address": "Times Square Building, B-3, Andheri-Kurla Road, Marol, Andheri (E), Mumbai 400059",
-        "phone": "+918779919652",
+        "phone": "+918779916252",
     },
     "kurla": {
         "name": "Persian Darbar - Kurla West",

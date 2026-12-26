@@ -47,9 +47,9 @@ const BRANCHES = [
     accent: "#f97316",
     address: "Times Square Building, B-3,\nAndheri-Kurla Road, Opposite\nMittal Industrial Estate, Marol, Andheri (E)",
     phones: [
-      "+91 87799 19652",
-      "+91 90829 94556",
-      "022 4968 2090",
+      "+91 87799 16252",
+      "+91 89282 94556",
+      "+91 74004 74216",
       "022 4968 3090",
       "022 4968 4090",
     ],

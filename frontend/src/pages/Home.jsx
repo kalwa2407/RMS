@@ -15,7 +15,7 @@ const HOME_BRANCHES = [
   {
     city: "ANDHERI", badge: "East Mumbai", accent: "#f97316",
     address: "Times Square Building, B-3,\nAndheri-Kurla Road, Marol, Andheri (E)",
-    phones: ["+91 87799 19652", "+91 90829 94556", "022 4968 2090"],
+    phones: ["+91 87799 16252", "+91 89282 94556", "+91 74004 74216"],
     mapSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.9!2d72.8796!3d19.1130!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b7e6b4af2f4b%3A0x0!2sTimes%20Square%20Building%20Andheri-Kurla%20Road%20Marol%20Andheri!5e0!3m2!1sen!2sin!4v1694000000001",
     mapLink: "https://maps.google.com/?q=Times+Square+Building+Andheri+Kurla+Road+Marol+Andheri+East+Mumbai",
   },

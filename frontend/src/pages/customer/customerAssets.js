@@ -134,7 +134,7 @@ export const PERSIAN_DARBAR_BRANCHES = [
     badge: 'East Mumbai',
     accent: '#f97316',
     image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?crop=entropy&cs=srgb&fm=jpg&w=600&q=80',
-    phones: ['+91 87799 19652', '+91 90829 94556'],
+    phones: ['+91 87799 16252', '+91 89282 94556', '+91 74004 74216'],
     timing: '11:30 AM - 12:30 AM',
     coordinates: { lat: 19.1130, lng: 72.8796 }
   },
